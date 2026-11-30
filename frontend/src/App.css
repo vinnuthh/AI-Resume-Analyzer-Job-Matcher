@@ -1,0 +1,113 @@
+/* ResumeIQ - Responsive design foundation */
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 80px;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  overflow-x: hidden;
+  -webkit-text-size-adjust: 100%;
+}
+
+button,
+a,
+input,
+textarea {
+  -webkit-tap-highlight-color: transparent;
+}
+
+button {
+  cursor: pointer;
+  touch-action: manipulation;
+}
+
+textarea {
+  font-family: inherit;
+  max-width: 100%;
+}
+
+img,
+svg {
+  max-width: 100%;
+}
+
+::selection {
+  background: #dce9f5;
+  color: #263849;
+}
+
+/* Smooth scrollbar */
+
+::-webkit-scrollbar {
+  width: 7px;
+}
+
+::-webkit-scrollbar-track {
+  background: #f7f9fb;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #cbd8e4;
+  border-radius: 20px;
+}
+
+/* Tablet and mobile */
+
+@media (max-width: 768px) {
+  html {
+    scroll-padding-top: 65px;
+  }
+
+  body {
+    overflow-x: hidden;
+  }
+
+  textarea {
+    font-size: 16px !important;
+  }
+
+  button,
+  a {
+    min-height: 42px;
+  }
+}
+
+/* Small mobile phones */
+
+@media (max-width: 480px) {
+  body {
+    min-width: 320px;
+  }
+
+  h2 {
+    overflow-wrap: break-word;
+  }
+
+  section {
+    scroll-margin-top: 70px;
+  }
+
+  button {
+    max-width: 100%;
+  }
+}
+
+/* Reduced motion accessibility */
+
+@media (prefers-reduced-motion: reduce) {
+
+  *,
+  *::before,
+  *::after {
+    scroll-behavior: auto !important;
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}
