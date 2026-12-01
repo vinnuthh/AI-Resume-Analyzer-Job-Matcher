@@ -1,4 +1,4 @@
-# ResumeIQ – AI-Powered Resume Analyzer & Job Matcher
+# ResumeIQ – AI Resume Analyzer & Job Matcher
 
 ResumeIQ is a full-stack AI-powered application designed to help job seekers analyze their resumes, compare their skills against job descriptions, and receive AI-generated suggestions to improve their resume relevance.
 
