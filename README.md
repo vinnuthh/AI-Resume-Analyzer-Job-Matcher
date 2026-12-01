@@ -4,7 +4,7 @@ ResumeIQ is a full-stack AI-powered application designed to help job seekers ana
 
 ## 🚀 Live Demo
 
-- **Frontend:** https://airesumeanalyser-rho.vercel.app/
+- **Frontend:** https://resumeiq-frontend-opal.vercel.app
 - **Backend API:** https://ai-resume-analyzer-job-matcher-0keb.onrender.com
 
 ## ✨ Features
